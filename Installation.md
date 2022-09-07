@@ -16,7 +16,7 @@ Drag the dock to the OBS UI to dock. (if it won't dock make sure the UI isn't lo
 ![docked](https://user-images.githubusercontent.com/46265156/188492664-513b53f6-11a0-4faf-b31f-8b386d5f130c.png)
 <br><br><br>
 # Step 4. 
-Install the browser_source.html to display your scoreboard into the scene you want it displayed.<br><br>
+Install the browser_source.html. Open the scene you want to display the scoreboard and add the "browser" source.<br><br>
 ![add-source-1](https://user-images.githubusercontent.com/46265156/188492808-35ceb3c6-6b2e-47e8-936a-8bd74a0d0ec2.png)
 <br><Br>
 Name the source:<br><br> 
