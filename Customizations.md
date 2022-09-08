@@ -1,6 +1,16 @@
+## Custom Logo
+Click the "Upload Custom Logo" button to upload your own logo into the scoreboard. <br>
+<i>see also. [Custom Logo Checkbox Text](https://github.com/ngholson/g4ScoreBoard/wiki/Customizations#custom-logo-checkbox-text)</i>
+<br><br><br>
+
+## Themes
+Currently there are 2 themes you can choose from, Dark and Yami. _(Yami is the new default theme in OBS v28.)_
+Plans are to add more in the future.
+<br><br><br>
+
 ## Custom Logo Checkbox Text
  _**UPDATE: to change the Custom Logo display text, simply click on the text and type what ever you wish in the box.**_
-
+<br>
 The logo name is limited to 13 characters. The software will automatically trim the name if necessary.
 <br><br>
 
@@ -22,10 +32,4 @@ control_panel.html
 ```
 </strike>
 
-## Themes
-Currently there are 2 themes you can choose from, Dark and Yami. _(Yami is the new default theme in OBS v28.)_
-Plans are to add more in the future.
 
-## Custom Logo
-Click the "Upload Custom Logo" button to upload your own logo into the scoreboard. <br>
-<i>see also. 
