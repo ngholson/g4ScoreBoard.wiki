@@ -24,3 +24,4 @@ control_panel.html
 
 ## Themes
 Currently there are 2 themes you can choose from, Dark and Yami. Yami is the new default theme in OBS v28.
+Plans are to add more in the future.
