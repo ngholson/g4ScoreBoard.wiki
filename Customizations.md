@@ -1,15 +1,19 @@
-## _**UPDATE: to change the Custom Logo display text, simply click on the text and type what ever you wish in the box.**_
+## Custom Logo Checkbox Text
+ _**UPDATE: to change the Custom Logo display text, simply click on the text and type what ever you wish in the box.**_
+
+The logo name is limited to 13 characters. The software will automatically trim the name if necessary.
+<br><br>
 
 <strike>
 You can change the name displayed for the custom Logo in the settings box by changing the following line in control_panel.html.
-there is a 13 character limit. The software will automatically trim the name. 
+there is a 13 character limit. The software will automatically trim the name.
 
 ```
 control_panel.html
 
 11 <html>
-12    <head>
-13	 <script>
+12    <head>_
+13	 <script
 14	 //---------------------------------------------------------------------------------------------
 15	 var versionNum = "1.6.0-28-daily-20220907";
 16	 var cLogoName = "Custom";  <-- change this line to anything you like. 
