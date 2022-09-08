@@ -1,4 +1,4 @@
-_**UPDATE**_: to change the Custom Logo display text, simply click on the text and type what ever you wish in the box. 
+## _**UPDATE: to change the Custom Logo display text, simply click on the text and type what ever you wish in the box.**_
 
 <strike>
 You can change the name displayed for the custom Logo in the settings box by changing the following line in control_panel.html.
