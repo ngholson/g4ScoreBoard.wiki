@@ -1,6 +1,6 @@
 _**UPDATE**_: to change the Custom Logo display text, simply click on the text and type what ever you wish in the box. 
 
-
+<strike>
 You can change the name displayed for the custom Logo in the settings box by changing the following line in control_panel.html.
 there is a 13 character limit. The software will automatically trim the name. 
 
@@ -17,3 +17,4 @@ control_panel.html
 18	 </script>
 ```
 
+</strike>
