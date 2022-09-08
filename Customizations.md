@@ -25,3 +25,6 @@ control_panel.html
 ## Themes
 Currently there are 2 themes you can choose from, Dark and Yami. _(Yami is the new default theme in OBS v28.)_
 Plans are to add more in the future.
+
+## Custom Logo
+Click the "Upload Custom Logo" button to upload your own logo into the scoreboard. <br>
