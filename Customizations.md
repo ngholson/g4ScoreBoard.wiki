@@ -28,3 +28,4 @@ Plans are to add more in the future.
 
 ## Custom Logo
 Click the "Upload Custom Logo" button to upload your own logo into the scoreboard. <br>
+<i>see also. 
