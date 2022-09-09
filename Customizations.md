@@ -1,5 +1,7 @@
 ## Custom Logo
 Click the "Upload Custom Logo" button to upload your own logo into the scoreboard. <br>
+also included in the download are 2 images that can be used as alternatives to a logo, 8-ball and 9-ball<BR>
+images can be used to display what game is being played. Really there is no wrong way to use this image spot.<br>
 <i>see also. [Custom Logo Checkbox Text](https://github.com/ngholson/g4ScoreBoard/wiki/Customizations#custom-logo-checkbox-text)</i>
 <br><br><br>
 
