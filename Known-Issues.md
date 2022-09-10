@@ -1,2 +1,2 @@
 ## Clock Glitch
-Occasionally the clock will glitch when you start a clock it will immediately show expired and sound the expired buzzer. because of the infrequent occurrence I have not been able to track down the cause.  
+Occasionally the clock will glitch, when you start a clock it will immediately show expired and sound the expired buzzer. because of the infrequent occurrence I have not been able to track down the cause.  
