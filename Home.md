@@ -11,6 +11,8 @@ Includes a shot clock inspired by the clock used during the Mosconi Cup and Euro
 
 [What's New](https://github.com/ngholson/g4ScoreBoard/blob/main/README.md#whats-new)
 
+[Live Demo](https://g4billiards.com/g4scoreboard_demo/)
+
 See [Releases Page](https://github.com/ngholson/g4ScoreBoard/releases) for most recent daily release.
 <br><br>
 The Wiki is still a work in progress, thank you for visiting!
