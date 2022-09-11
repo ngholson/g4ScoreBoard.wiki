@@ -1,3 +1,8 @@
 ## Local Shot Clock Display
 
 best usage is to add "shot_clock_display.html" as a "browser" Source to an empty scene then set that scene as a fullscreen projector on a secondary display you can use to show the players the clock.  
+
+
+## Opacity Slider
+adjusting this slider will adjust the overall opacity of the scoreboard in the stream.<br><br>
+![opacity_slider](https://user-images.githubusercontent.com/46265156/189525011-5499eed8-fb72-4bbe-9cac-3fd7dde3346a.png)
