@@ -1,5 +1,3 @@
-Welcome to the g4ScoreBoard wiki!
-
 <div align="center">
 <img src ="https://g4billiards.com/coinflip/images/9ball_clipart_stylized_100.png"><br>
 <b>g4ScoreBoard</b><hR>
