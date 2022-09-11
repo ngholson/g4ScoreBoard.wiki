@@ -20,7 +20,6 @@ The logo name is limited to 13 characters. The software will automatically trim 
 <br><BR><BR>
 ## Sponsor Logos
 you can store up to 3 "Sponsor Logos" (can be used to store and display any logos). Selecting "Sponsor Logos" will turn off the Custom Logo.
-Sponsor logos will rotate every 20 seconds. To turn on check the "Sponsor Logos" checkbox.<br><br>
-![sponsor1](https://user-images.githubusercontent.com/46265156/189526334-b5cf6a5e-1ec2-4289-accc-2c9d2826892e.png)
-<br><br>Use the L1, L2, and L3 buttons to store your Sponsor Logos.<br><br>
-![sponsor2](https://user-images.githubusercontent.com/46265156/189526341-3d556931-fa43-44c7-b95d-4a6bd287524d.png)
+Sponsor logos will rotate every 20 seconds. To turn on check the "Sponsor Logos" checkbox.(figure 1.) then use the L1, L2, and L3 buttons to store your Sponsor Logos.(figure 2.)<br><br>figure 1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; figure 2.<br>
+![sponsor1](https://user-images.githubusercontent.com/46265156/189526871-7e585a1f-0f7a-435a-8613-9c6af1b0a5a0.png)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+![sponsor2](https://user-images.githubusercontent.com/46265156/189526873-7fef161d-fdb6-4f76-97d4-89b2fb1918a2.png)
