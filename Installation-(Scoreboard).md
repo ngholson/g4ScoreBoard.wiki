@@ -29,5 +29,5 @@ Make sure that the Width is <b>1920</b> and the Height is <b>1080</b>.<br><b><i>
 ![add-browser-source-3](https://user-images.githubusercontent.com/46265156/188492965-916bdd5d-dc27-467c-ac99-eeae81c004ac.png)
 <BR><br><br>
 # Complete.
-Next up is [Hotkey Installation](https://github.com/ngholson/g4ScoreBoard/wiki/Hotkey-Installation)<br><br>
+Next up is [Hotkey Installation](https://github.com/ngholson/g4ScoreBoard/wiki/Installation-(Hotkey))<br><br>
 ![install-complete](https://user-images.githubusercontent.com/46265156/188493271-87d87542-f56a-4fef-871f-5342735018ea.png)
