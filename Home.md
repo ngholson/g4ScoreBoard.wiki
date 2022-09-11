@@ -10,11 +10,9 @@ Includes a shot clock inspired by the clock used during the Mosconi Cup and Euro
 <b><i>Docks Cleanly into the OBS user interface</i></b><br><br>
 
 [What's New](https://github.com/ngholson/g4ScoreBoard/wiki/What's--New)
-
 [Live Demo](https://g4billiards.com/g4scoreboard_demo/)
-
 See [Releases Page](https://github.com/ngholson/g4ScoreBoard/releases) for most recent daily release.
 <br><br>
-The Wiki is still a work in progress, thank you for visiting!
+Thank you for visiting!
 
 </div>
