@@ -1,4 +1,6 @@
 ```
+2022SEPT14 - Included the Custom logo in the Sponsor logo Slideshow.
+
 2022SEPT13 - Fixed Known Issue, where clock would occasionally start at 0.
 
 2022SEPT11 - Added experimental option 'opacity slider'. see Experimental page for details.
