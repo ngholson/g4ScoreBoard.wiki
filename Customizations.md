@@ -25,4 +25,5 @@ Sponsor logos will rotate every 20 seconds. To turn on check the "Sponsor Logos"
 ![sponsor2](https://user-images.githubusercontent.com/46265156/189526873-7fef161d-fdb6-4f76-97d4-89b2fb1918a2.png)
 <br><BR><BR>
 ## Scoreboard Size
-Change the size of the scoreboard in your stream. simply select a size (small, medium, large) from the menu in the control panel. 
+Change the size of the scoreboard in your stream. simply select a size (small, medium, large) from the menu in the control panel. <br><br>
+![scoreboard_size](https://user-images.githubusercontent.com/46265156/190518525-2270a77b-3d57-4e7d-88f4-5347c3b5d5d6.png)
