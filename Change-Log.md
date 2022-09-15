@@ -1,4 +1,7 @@
 ```
+2022SEPT15 - Added size options for scoreboard. 3 options, small, medium, and large. just 
+             select your option from the top of the control panel and it will change in the stream. 
+
 2022SEPT14 - Included the Custom logo in the Sponsor logo Slideshow.
 
 2022SEPT13 - Fixed Known Issue, where clock would occasionally start at 0.
