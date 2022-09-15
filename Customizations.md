@@ -23,3 +23,6 @@ you can store up to 3 "Sponsor Logos" (can be used to store and display any logo
 Sponsor logos will rotate every 20 seconds. To turn on check the "Sponsor Logos" checkbox.(figure 1.) then use the L1, L2, and L3 buttons to store your Sponsor Logos.(figure 2.)<br><br>figure 1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; figure 2.<br>
 ![sponsor1](https://user-images.githubusercontent.com/46265156/189526871-7e585a1f-0f7a-435a-8613-9c6af1b0a5a0.png)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![sponsor2](https://user-images.githubusercontent.com/46265156/189526873-7fef161d-fdb6-4f76-97d4-89b2fb1918a2.png)
+<br><BR><BR>
+## Scoreboard Size
+Change the size of the scoreboard in your stream. simply select a size (small, medium, large) from the menu in the control panel. 
