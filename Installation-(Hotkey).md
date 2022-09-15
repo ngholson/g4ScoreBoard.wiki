@@ -9,7 +9,7 @@ Click the "+" in the left corner to add the script.
 ![hk_step2](https://user-images.githubusercontent.com/46265156/188997774-dd0e1254-de7b-45e5-8005-2e11d4293606.png)
 
 ## Step 3.
-Navigate to the "g4ScoreBoard_hotkeys.lua" included with the scoreboard download and click "Open".
+Navigate to and select the "g4ScoreBoard_hotkeys.lua" included with the scoreboard download and click "Open".
 
 ![hk_step3](https://user-images.githubusercontent.com/46265156/188997888-ad9cecd0-6352-4768-85a0-a64aa2374021.png)
 
