@@ -1,4 +1,6 @@
 ```
+2022SEPT16 - Added all of the original OBS themes to the theme options (grey, acri, rachni, light, yami, dark) 
+
 2022SEPT15 - Added size options for scoreboard. 3 options, small, medium, and large. just 
              select your option from the top of the control panel and it will change in the stream. 
 
