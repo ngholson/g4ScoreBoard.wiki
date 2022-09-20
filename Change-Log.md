@@ -1,4 +1,8 @@
 ```
+2022SEPT20 - Rewrite of all broadcastChannel functions. 
+           - changed browser_source css to remove background automatically. 
+             no need for custom css from OBS. (doesn't hurt to leave it but it isn't necessary)
+
 2022SEPT16 - Added all of the original OBS themes to the theme options 
              (grey, acri, rachni, light, yami, dark) 
            - fixed custom logo label issue. was not persistent. 
