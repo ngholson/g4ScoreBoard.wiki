@@ -1,4 +1,7 @@
 ```
+2022SEPT21 - Fixed Known issue with light theme and button font color issues. 
+           - restructure source code.
+
 2022SEPT20 - Rewrite of all broadcastChannel functions. 
            - several functions rewritten for efficiency, removing redundant functions. 
            - changed browser_source css to remove background automatically. 
