@@ -1,5 +1,5 @@
 ```
-2022SEPT21 - Fixed Known issue with light theme and button font color issues. 
+2022SEPT21 - Fixed Known issue with light theme and button font colors. 
            - restructure source code.
 
 2022SEPT20 - Rewrite of all broadcastChannel functions. 
