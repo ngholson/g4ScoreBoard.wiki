@@ -9,7 +9,9 @@
 
 2022SEPT16 - Added all of the original OBS themes to the theme options 
              (grey, acri, rachni, light, yami, dark) 
-           - fixed custom logo label issue. was not persistent. 
+           - fixed custom logo label issue. was not persistent.
+           - re-fixed clock start at 0 issue, it was fixed but, i don't know, i guess, i rolled something
+             back and overwrote the fix, either way it is fixed again.
 
 2022SEPT15 - Added size options for scoreboard. 3 options, small, medium, and large. just 
              select your option from the top of the control panel and it will change in the stream. 
