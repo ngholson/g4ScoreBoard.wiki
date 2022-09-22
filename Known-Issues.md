@@ -10,4 +10,5 @@ The 2.4MB file size limit is not exact. the margin of error is much larger than 
 
 
 ## Light Theme
-light theme has issues with font color for some buttons, i will  fix it later, it does not affect function.
+UPDATE: FIXED 2022SEPT21<br>
+<strike>light theme has issues with font color for some buttons, i will  fix it later, it does not affect function.</strike>
