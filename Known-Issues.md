@@ -1,5 +1,6 @@
 ## <strike>Clock Glitch</strike>
 UPDATE: FIXED 2022SEPT13<BR>
+it appears that this issue still exists, i am working on a solution. <br>
 <strike>Occasionally the clock will glitch, when you start a clock it will immediately show expired and sound the expired buzzer. because of the extremely infrequent occurrence I have not been able to track down the cause.  <br><i>(if it  happens to you and you know why it happened shoot me a message so i can fix  it, thanks)</i></strike>
 
 
