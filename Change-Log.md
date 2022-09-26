@@ -1,4 +1,8 @@
 ```
+2022SEPT25 - Clock 0 glitch had returned. found new solution, after rigorous testing
+             i believe that this is finally fixed. going to leave the posting as
+             known issue until i am positive it is resolved. 
+
 2022SEPT21 - Fixed Known issue with light theme and button font colors. 
            - restructure source code.
 
