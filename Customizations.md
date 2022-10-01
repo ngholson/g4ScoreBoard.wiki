@@ -6,8 +6,8 @@ images can be used to display what game is being played. Really there is no wron
 <br><br><br>
 
 ## Themes
-Currently there are 2 themes you can choose from, Dark and Yami. _(Yami is the new default theme in OBS v28.)_
-Plans are to add more in the future.<br><i> See also. [Themes](https://github.com/ngholson/g4ScoreBoard/wiki/Themes)</i>
+Choose from 6 standard OBS themes, dark, grey, yami, acri, light, rachni (Yami is the new default theme in OBS v28.)
+[Themes](https://github.com/ngholson/g4ScoreBoard/wiki/Themes)</i>
 <br><br><br>
 
 ## Custom Logo Checkbox Text
