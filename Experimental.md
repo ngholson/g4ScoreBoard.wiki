@@ -6,3 +6,7 @@ best usage is to add "shot_clock_display.html" as a "browser" Source to an empty
 ## Opacity Slider
 adjusting this slider will adjust the overall opacity of the scoreboard in the stream.<br><br>
 ![opacity_slider](https://user-images.githubusercontent.com/46265156/189525011-5499eed8-fb72-4bbe-9cac-3fd7dde3346a.png)
+
+## browser_compact.html
+a new compact version of the scoreboard. this has been tested extensively however that does not 
+guarantee that it is bug free. this is still an experimental piece of code. 
