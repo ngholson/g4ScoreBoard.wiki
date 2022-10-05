@@ -1,5 +1,5 @@
 ```
-2022OCT04  - Added new option browser_compact.html - an ultra compact version
+ 2022OCT04 - Added new option browser_compact.html - an ultra compact version
              of the g4ScoreBoard. Simply add it in as a "browser" source to you scene.
              See the 'Experimental' page in this wiki for more information.
 
