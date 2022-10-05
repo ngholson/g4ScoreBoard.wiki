@@ -1,4 +1,7 @@
 ```
+2022OCT04  - Added new option browser_compact.html - an ultra compact version
+             of the g4ScoreBoard. Simply add it in as a "browser" source to you scene.
+
 2022SEPT25 - Clock 0 glitch had returned. found new solution, after rigorous testing
              i believe that this is finally fixed. going to leave the posting as
              known issue until i am positive it is resolved. 
