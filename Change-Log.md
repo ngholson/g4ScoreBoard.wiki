@@ -1,4 +1,7 @@
 ```
+ 2022OCT12 - Added new XL scoreboard size option and increased the size of the player name fonts in the "large" scoreboard. 
+             thank you to courtyard931 for the feedback.
+ 
  2022OCT04 - Added new option browser_compact.html - an ultra compact version
              of the g4ScoreBoard. Simply add it in as a "browser" source to you scene.
              See the 'Experimental' page in this wiki for more information.
