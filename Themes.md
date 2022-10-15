@@ -1,7 +1,7 @@
 # Yami: (New for OBS 28)
-![obs_yami_theme](https://user-images.githubusercontent.com/46265156/188552672-8f4bbb82-74c0-4fee-99d0-963d9948ab2a.png)
+![image](https://user-images.githubusercontent.com/46265156/195994633-321020b9-4aac-4d75-8e66-670758b61240.png)
 # Dark: 
-![obs_dark_theme](https://user-images.githubusercontent.com/46265156/188553041-ab2204b1-37a0-4fb8-9dcb-196f8629e25c.png)
+![image](https://user-images.githubusercontent.com/46265156/195994602-c468816c-9346-40d4-9835-9d6af870999c.png)
 <br><br>
 # Acri:
 ![image](https://user-images.githubusercontent.com/46265156/195994375-5a2e2c9d-a32d-45a1-9113-e32899766b6a.png)
