@@ -1,4 +1,6 @@
 ```
+ 2022OCT13 - Increased fonts everywhere.
+ 
  2022OCT12 - Added new XL scoreboard size option and increased the size of the player name 
              fonts in the "large" scoreboard. 
              thank you to courtyard931 for the feedback.
