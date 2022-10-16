@@ -1,6 +1,6 @@
 ```
  2022OCT13 - Increased font size everywhere.
-             Hotkey support was broken, fixed.
+           - Hotkey support was broken, fixed.
  
  2022OCT12 - Added new XL scoreboard size option and increased the size of the player name 
              fonts in the "large" scoreboard. 
