@@ -1,4 +1,8 @@
 ```
+ 2022OCT24 - New Software g4BallMinder (bad name i know, if you have a better idea i am
+             open to suggestions) has been launched. a simple utility to keep track
+             of which balls are remaining on the table for stream viewers. 
+
  2022OCT13 - Increased font size everywhere.
            - Hotkey support was broken, fixed.
  
