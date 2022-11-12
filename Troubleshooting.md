@@ -1,5 +1,9 @@
 ### Control Panel not changing Scoreboard overlay. 
-ensure that the "Local File" check box in the properties for the browser_source is NOT checked. 
+ensure that the "Local File" check box in the properties for the browser_source is NOT checked.<br> 
+select and copy the full path to browser_source.html from the properties window<br>
+uncheck the "Local File" checkbox<br>
+paste back in the path to browser_source.html<br>
+click "OK"
 
 <hr>
 
