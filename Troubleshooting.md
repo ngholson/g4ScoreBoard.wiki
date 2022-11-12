@@ -8,4 +8,4 @@ click "OK"
 <hr>
 
 ### Scoreboard size and image placement is off
-verify that the properties for the browser source have the height and width at 1920x1080.
+verify that the properties for the browser source have the height and width set to be 1920x1080.
