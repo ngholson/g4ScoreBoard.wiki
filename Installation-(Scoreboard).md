@@ -24,7 +24,7 @@ Name the source:<br><br>
 <BR><br><br>
 # Step 5. 
 Configure the browser source. Type the location of the "browser_source.html" file that you downloaded.<br>
-Make sure that the Width is <b>1920</b> and the Height is <b>1080</b>.<br><b><i>(This must be set to 1920x1080 regardless of your stream settings.)</b></i><br><b><i>\*make sure you do NOT check the "Local File" checkbox*</i></b>
+Make sure that the Width is <b>1920</b> and the Height is <b>1080</b>.<br><b><i>(This must be set to 1920x1080 regardless of your stream settings.)</b></i><br><b><i>\*Do NOT check the "Local File" checkbox*</i></b>
 <br><br>
 ![add-browser-source-3](https://user-images.githubusercontent.com/46265156/188492965-916bdd5d-dc27-467c-ac99-eeae81c004ac.png)
 <BR><br><br>
