@@ -1,6 +1,6 @@
-## [Download Here](https://github.com/ngholson/g4BallTracker/archive/refs/heads/main.zip)
+<div align="center"><h4><a href="https://github.com/ngholson/g4BallTracker/archive/refs/heads/main.zip">Download Here</a></h4>This is a companion product for the <a href="https://obsproject.com/forum/resources/g4scoreboard-a-pool-billiards-score-board.1586/">g4ScoreBoard</a>, but can also be used as a stand alone package.</div>
 
-This is a companion product for the [g4ScoreBoard](https://obsproject.com/forum/resources/g4scoreboard-a-pool-billiards-score-board.1586/), but can also be used as a stand alone package.<br><br>
+***
 
 **USE:**<br>
 * Choose which game `eight` `nine` or `ten` from the list and select overlay size.
