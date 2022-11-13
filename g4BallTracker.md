@@ -1,6 +1,6 @@
 ### [Download Here](https://github.com/ngholson/g4BallTracker/archive/refs/heads/main.zip)
 
-This is a companion product for the [g4ScoreBoard](https://github.com/ngholson/g4ScoreBoard/archive/refs/heads/main.zip), but can also be used as a stand alone package.<br><br>
+This is a companion product for the [g4ScoreBoard](https://github.com/ngholson/g4ScoreBoard/wiki), but can also be used as a stand alone package.<br><br>
 
 **USE:**<br>
 * Choose which game `eight` `nine` or `ten` from the list and select overlay size.
