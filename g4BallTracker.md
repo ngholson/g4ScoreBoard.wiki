@@ -1,4 +1,4 @@
-<h4><a href="https://github.com/ngholson/g4BallTracker/archive/refs/heads/main.zip">Download Here</a></h4>
+#### [Download Here](https://github.com/ngholson/g4BallTracker/archive/refs/heads/main.zip)
 
 This is a companion product for the [g4ScoreBoard](https://obsproject.com/forum/resources/g4scoreboard-a-pool-billiards-score-board.1586/), but can also be used as a stand alone package.<br><br>
 
@@ -16,7 +16,7 @@ If [g4ScoreBoard](https://obsproject.com/forum/resources/g4scoreboard-a-pool-bil
 
 ***
 
-### **SETUP:**<br>
+#### **SETUP:**<br>
 * Open ```config.js``` in any text editor and change to suit your preferences <i>(see below)</i>.
 * Add a new ```Custom Browser Dock``` in OBS, point this to the ```control-panel.html``` file in this download.
 * Add a new ```Browser``` source to your scene. change the URL the the path of ```browser-source.html```.<br><br>
@@ -38,7 +38,7 @@ If [g4ScoreBoard](https://obsproject.com/forum/resources/g4scoreboard-a-pool-bil
 
 ***
 
-### **SCREENSHOTS:**<br>
+#### **SCREENSHOTS:**<br>
 <img src="https://obsproject.com/forum/attachments/tv_colors-png.87902/"><br><br>
 <img src="https://obsproject.com/forum/attachments/standard_colors-png.87901/">
  
