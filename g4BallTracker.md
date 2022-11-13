@@ -1,4 +1,4 @@
-<h4><a href="https://github.com/ngholson/g4BallTracker/archive/refs/heads/main.zip">Download Here</h4>
+<h4><a href="https://github.com/ngholson/g4BallTracker/archive/refs/heads/main.zip">Download Here</a></h4>
 
 This is a companion product for the [g4ScoreBoard](https://obsproject.com/forum/resources/g4scoreboard-a-pool-billiards-score-board.1586/), but can also be used as a stand alone package.<br><br>
 
