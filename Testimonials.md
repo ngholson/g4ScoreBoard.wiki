@@ -6,7 +6,7 @@ _-GitHub User<br>_
 **_"The more I look at this the better it gets."_<br>**
 _-John H. <br>_
 <br>
-**_"this is the best solution that I have found. Great job on this one!"_<br>**
+**_"This is the best solution that I have found. Great job on this one!"_<br>**
 _-GitHub User<br>_
 <br>
 **_"Great Software!"_<br>**
