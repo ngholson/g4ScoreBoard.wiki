@@ -4,7 +4,9 @@
 _-GitHub User<br>_
 <br>
 **_"The more I look at this the better it gets."_<br>**
-_-John H. <br>_
+**_"Thank you so much for a great looking product"_**<br>
+**_"I love everything about this!"_**<br>
+_-John H. (USA)<br>_
 <br>
 **_"This is the best solution that I have found. Great job on this one!"_<br>**
 _-GitHub User<br>_
