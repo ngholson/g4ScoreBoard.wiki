@@ -1,14 +1,14 @@
 **What people are saying about g4ScoreBoard:**
 
-_"Just wanted to say thank you for developing this, it's a great app and very easy to configure. Very impressive and user friendly."_<br>
--GitHub User<br>
+**_"Just wanted to say thank you for developing this, it's a great app and very easy to configure. Very impressive and user friendly."_<br>**
+_-GitHub User<br>_
 <br>
-_"The more I look at this the better it gets."_<br>
--John H. <br>
+**_"The more I look at this the better it gets."_<br>**
+_-John H. <br>_
 <br>
-_"this is the best solution that I have found. Great job on this one!"_<br>
--GitHub User<br>
+**_"this is the best solution that I have found. Great job on this one!"_<br>**
+_-GitHub User<br>_
 <br>
-_"Great Software!"_<br>
--GitHub User<br>
+**_"Great Software!"_<br>**
+_-GitHub User<br>_
 <br>
