@@ -38,7 +38,7 @@ If [g4ScoreBoard](https://obsproject.com/forum/resources/g4scoreboard-a-pool-bil
 
 ***
 
-#### **SCREENSHOTS:**<br>
+**SCREENSHOTS:**<br><br>
 <img src="https://obsproject.com/forum/attachments/tv_colors-png.87902/"><br><br>
 <img src="https://obsproject.com/forum/attachments/standard_colors-png.87901/">
  
