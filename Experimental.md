@@ -1,4 +1,4 @@
-## Local Shot Clock Display
+## Local Shot Clock Display (Visible clock for local players)
 
 best usage is to add ```shot_clock_display.html``` as a ```browser``` Source to an empty scene then set that scene as a fullscreen projector on a secondary display you can use to show the players the clock. <br><br> It can also be added to a scene in your stream as shot clock if you choose.
 <br><BR><BR>
