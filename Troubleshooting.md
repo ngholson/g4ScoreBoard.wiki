@@ -7,5 +7,5 @@ click "OK"
 
 <hr>
 
-### Scoreboard size and image placement is off
+### Scoreboard size and image placement is incorrect
 verify that the properties for the browser source have the width and height set to be 1920x1080.
