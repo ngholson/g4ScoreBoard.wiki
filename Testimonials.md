@@ -1,4 +1,4 @@
-**What people are saying about g4ScoreBoard:**
+**What people are saying about [g4ScoreBoard](https://github.com/ngholson/g4ScoreBoard/wiki)**
 
 ***
 
