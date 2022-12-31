@@ -16,7 +16,7 @@ If [g4ScoreBoard](https://obsproject.com/forum/resources/g4scoreboard-a-pool-bil
 
 ***
 
-#### **SETUP:**<br>
+**SETUP:**<br>
 * Open ```config.js``` in any text editor (ex: notepad, notepad++, etc) and change to suit your preferences <i>(see below)</i>.
 * Add a new ```Custom Browser Dock``` in OBS, point this to the ```control-panel.html``` file in this download.
 * Add a new ```Browser``` source to your scene. change the URL the the path of ```browser-source.html```.<br><br>
