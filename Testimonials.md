@@ -21,4 +21,16 @@ _-GitHub User_<br>
 
 **_"Great Software!"_<br>**
 _-GitHub User_<br>
+
+***
+
+**_"Looks great!"_<br>**
+**_"I've been looking for something like this for a while"_<br>**
+_-Bob B. (Facebook)_<br>
+
+***
+
+**_"I absolutely love it!"_<br>**
+**_"Everything's super easy and convenient."_<br>**
+_-Jarred M. (Limestone Legends Billiards, USA)_<br>
 <br>
