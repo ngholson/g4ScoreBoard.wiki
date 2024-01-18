@@ -30,6 +30,12 @@ _-Bob B. (Facebook)_<br>
 
 ***
 
+**_"Great work on the pool score keeping dock and balls overlay. Very well done!"<br>
+"I freaking LOVE the way you've built in scoring right into OBS. That is just AMAZING."_<br>**
+_-Justin S. (OBS Forums)_<br>
+
+***
+
 **_"I absolutely love it!"_<br>**
 **_"Everything's super easy and convenient."_<br>**
 _-Jarred M. (Limestone Legends Billiards, USA)_<br>
