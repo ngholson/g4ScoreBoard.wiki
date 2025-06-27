@@ -1,7 +1,7 @@
 ```
-2025MAY20 - Added ability to change point value from control panel, **FEATURE REQUEST**
+ 2025MAY20 - Added ability to change point value from control panel, **FEATURE REQUEST**
  
-2022OCT24 - New Software, g4BallTracker, has been launched. a simple utility to keep track
+ 2022OCT24 - New Software, g4BallTracker, has been launched. a simple utility to keep track
              of which balls are remaining on the table for stream viewers. It is
              intended to be a companion for the g4ScoreBoard. more info can be found:
              https://github.com/ngholson/g4BallTracker
