@@ -1,1 +1,1 @@
-<div align="center">g4ScoreBoard for OBS<br>Download latest build: <a href="https://github.com/ngholson/g4ScoreBoard/releases">Here</a><br></div>
+<div align="center">g4ScoreBoard for OBS<br>Download latest build: <a href="https://obsproject.com/forum/resources/g4scoreboard-a-pool-billiards-score-board.1586/download">Here</a><br></div>
