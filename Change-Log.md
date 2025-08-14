@@ -1,4 +1,6 @@
 ```
+ 2025AUG14 - Added auto update check with built in download option
+ 
  2025MAY20 - Added ability to change point value from control panel, **FEATURE REQUEST**
  
  2022OCT24 - New Software, g4BallTracker, has been launched. a simple utility to keep track
