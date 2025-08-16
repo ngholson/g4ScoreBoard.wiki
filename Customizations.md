@@ -16,7 +16,7 @@ To change the Custom Logo display text, simply click on the text and type what e
 The logo name is limited to 13 characters. The software will automatically trim the name if necessary.
 <br><i>see illustration</i><br><br>
 
-![custom_logo_label](https://user-images.githubusercontent.com/46265156/189526005-4d2d0463-b2bb-42eb-9b93-bd74b1ca51eb.png)
+<img width="318" height="668" alt="image" src="https://github.com/user-attachments/assets/e7ac32fd-4e38-49fc-be29-178f66c9d69b" />
 <br><BR><BR>
 ## Sponsor Logos
 you can store up to 3 "Sponsor Logos" (can be used to store and display any logos). Selecting "Sponsor Logos" will turn off the Custom Logo.
