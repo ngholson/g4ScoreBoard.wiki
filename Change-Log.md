@@ -1,4 +1,6 @@
 ```
+ 2025AUG15 - No longer stuck with the salotto logo on the left panel, can be changed, and the labels in Control Panel are editable as well. 
+
  2025AUG14 - Added auto update check with built in download option
  
  2025MAY20 - Added ability to change point value from control panel, **FEATURE REQUEST**
