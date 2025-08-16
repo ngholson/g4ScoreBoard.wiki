@@ -18,7 +18,7 @@ The logo name is limited to 13 characters. The software will automatically trim 
 
 <img width="318" height="668" alt="image" src="https://github.com/user-attachments/assets/e7ac32fd-4e38-49fc-be29-178f66c9d69b" />
 <br><BR><BR>
-## Sponsor Logos
+Sponsor Logos
 you can store up to 3 "Sponsor Logos" (can be used to store and display any logos). Selecting "Sponsor Logos" will turn off the Custom Logo.
 Sponsor logos will rotate every 20 seconds. To turn on check the "Sponsor Logos" checkbox. then use the L1, L2, and L3 buttons to store your Sponsor Logos.<br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
 <img width="324" height="660" alt="image" src="https://github.com/user-attachments/assets/69ebeaa0-a014-4119-a5d4-4de46f390f30" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
