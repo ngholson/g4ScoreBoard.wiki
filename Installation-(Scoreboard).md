@@ -1,5 +1,5 @@
 After you have downloaded and extracted the scoreboard, open OBS:
-
+_note: screenshots are from an older version_
 # Step 1.
 From the "Docks" menu then click on "Custom Browser Docks..."<br><br>
 ![Docks](https://user-images.githubusercontent.com/46265156/188492258-4702387d-56fe-4cae-8dfc-45155ede2cfa.png)
