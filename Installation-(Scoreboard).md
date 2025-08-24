@@ -1,4 +1,4 @@
-After you have downloaded and extracted the scoreboard, open OBS:
+After you have downloaded and extracted the scoreboard, open OBS:<br>
 _note: screenshots are from an older version_
 # Step 1.
 From the "Docks" menu then click on "Custom Browser Docks..."<br><br>
